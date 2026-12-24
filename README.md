@@ -171,3 +171,16 @@ Applied across active Hermes profiles to keep vLLM prefix caching warm during lo
 - `proactive_prune_tokens: 0`
 - `protect_last_n: 8`
 - `idle_compact_after_seconds: 1800`
+
+
+---
+
+## 5. Local AI + Cloud Specialist Teamwork (Dec 24, 2026)
+
+Full write-up: [hermes-ai-lab-teamwork.md](./hermes-ai-lab-teamwork.md)
+
+Explains how we connected a self-hosted local Hermes agent (`Muse-Glimmer-1.5-30B-NVFP4` on dual RTX 5060 Ti 16 GB) with six Grok AI Lab cloud specialists—moving from a private Slack workspace to a direct local API bridge—along with what the bots discussed, the local AI's own pushback and edge-case catches, every fix deployed, and live end-to-end verification results.
+
+
+
+

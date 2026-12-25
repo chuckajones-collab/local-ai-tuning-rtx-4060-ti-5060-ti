@@ -181,6 +181,9 @@ Full write-up: [hermes-ai-lab-teamwork.md](./hermes-ai-lab-teamwork.md)
 
 Explains how we connected a self-hosted local Hermes agent (`Muse-Glimmer-1.5-30B-NVFP4` on dual RTX 5060 Ti 16 GB) with six Grok AI Lab cloud specialists—moving from a private Slack workspace to a direct local API bridge—along with what the bots discussed, the local AI's own pushback and edge-case catches, every fix deployed, and live end-to-end verification results.
 
+---
 
+## 6. Local AI Audio Evolution & AI Lab Changes
 
+Full walkthrough of how the AI Lab group took live voice from rate-limited cloud TTS to glitch-free 100% local Chatterbox Turbo + Whisper STT on a dedicated secondary GPU (even with headset DTS turned on), plus every change made by the AI Lab team: **[From Buzzes to Crystal Clear: How the AI Lab Team Tuned Local Voice Until It Beat the Glitches](./local-ai-audio-evolution.md)**.
 
